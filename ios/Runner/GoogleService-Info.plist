@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyDu7h2pMxemf6lex5-QKYvnmlzoaHnsyQk</string>
+	<key>GCM_SENDER_ID</key>
+	<string>991340907761</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.Sadeesa.spotifyclone</string>
+	<key>PROJECT_ID</key>
+	<string>spotify-804bc</string>
+	<key>STORAGE_BUCKET</key>
+	<string>spotify-804bc.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:991340907761:ios:2fa672cc67f1bc1b8d2d50</string>
+</dict>
+</plist>
